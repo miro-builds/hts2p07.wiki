@@ -8,6 +8,8 @@ Steps 5 and 6 of the [setup guide](Setup-guide).
 | Analog ground | **D21 or D22**, the ECU sensor grounds, not an engine ground |
 | Power and power ground | As the controller's manual says |
 
+![The three OBD1 ECU plugs seen from the wire side, latches on top. On plug D: D12 takes the wideband signal, D21 or D22 the analog ground, D14 stays unconnected.](images/wideband-obd1-pinout.svg)
+
 - Unplug the stock LAF sensor. The controller's sensor takes its place.
 - If the D12 cavity of the harness is empty, add a terminal.
 
